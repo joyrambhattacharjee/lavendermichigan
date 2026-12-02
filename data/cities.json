@@ -1,0 +1,59 @@
+{
+  "comment": "Metro demand pages. These generate 'Lavender Farms near {city}' pages that list the nearest farms by driving-distance proxy, capturing high-volume metro searches where the closest farm is in a nearby town. radiusMi caps how far out to list; count caps how many to show.",
+  "metros": [
+    {
+      "name": "Detroit",
+      "slug": "detroit",
+      "lat": 42.3314,
+      "lng": -83.0458,
+      "radiusMi": 70,
+      "count": 10,
+      "blurb": "There is no lavender farm inside Detroit itself, but several are within an easy drive in Macomb, Wayne and the Thumb. Here are the closest lavender farms to Detroit, nearest first."
+    },
+    {
+      "name": "Ann Arbor",
+      "slug": "ann-arbor",
+      "lat": 42.2808,
+      "lng": -83.7430,
+      "radiusMi": 60,
+      "count": 10,
+      "blurb": "The lavender farms closest to Ann Arbor are a short drive south and west, around Milan, Manchester and Belleville. Here they are, nearest first."
+    },
+    {
+      "name": "Grand Rapids",
+      "slug": "grand-rapids",
+      "lat": 42.9634,
+      "lng": -85.6681,
+      "radiusMi": 60,
+      "count": 10,
+      "blurb": "West Michigan is lavender country. The farms closest to Grand Rapids are clustered in Lowell, Caledonia, Allegan and Fennville. Here they are, nearest first."
+    },
+    {
+      "name": "Lansing",
+      "slug": "lansing",
+      "lat": 42.7325,
+      "lng": -84.5555,
+      "radiusMi": 60,
+      "count": 10,
+      "blurb": "The lavender farms closest to Lansing sit just east and north of the city, around Webberville and the mid-Michigan countryside. Here they are, nearest first."
+    },
+    {
+      "name": "Kalamazoo",
+      "slug": "kalamazoo",
+      "lat": 42.2917,
+      "lng": -85.5872,
+      "radiusMi": 60,
+      "count": 10,
+      "blurb": "The closest lavender farms to Kalamazoo are just west and south in Mattawan, Allegan and the southwest corner. Here they are, nearest first."
+    },
+    {
+      "name": "Traverse City",
+      "slug": "traverse-city",
+      "lat": 44.7631,
+      "lng": -85.6206,
+      "radiusMi": 70,
+      "count": 10,
+      "blurb": "Northern Michigan's lavender farms are scattered across the Leelanau and Benzie hills near Traverse City. Here are the closest, nearest first."
+    }
+  ]
+}

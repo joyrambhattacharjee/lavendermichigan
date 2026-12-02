@@ -1,0 +1,16 @@
+# Build output (regenerate with: node src/build.mjs)
+dist/
+
+# Cloudflare Wrangler cache/state
+.wrangler/
+
+# Dependencies
+node_modules/
+
+# Local agent/editor settings
+.claude/settings.local.json
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.log

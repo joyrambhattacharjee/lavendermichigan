@@ -1,0 +1,10 @@
+# Netlify config. Connect this repo in Netlify and it will build with these settings.
+[build]
+  command = "node src/build.mjs"
+  publish = "dist"
+
+# Clean URLs already use /folder/index.html, so no redirects are required.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

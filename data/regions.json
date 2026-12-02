@@ -1,0 +1,34 @@
+{
+  "metro-detroit": {
+    "name": "Metro Detroit & Southeast Michigan",
+    "slug": "metro-detroit",
+    "order": 1,
+    "window": "Early–mid July",
+    "windowNote": "blooms first",
+    "blurb": "Farms within easy reach of Detroit, Ann Arbor and the Thumb — Romeo, Milan, Belleville, Armada and Imlay City — including the state's biggest lavender festivals. Being the warm, southern end of the state, these fields usually open first."
+  },
+  "mid": {
+    "name": "Mid-Michigan",
+    "slug": "mid-michigan",
+    "order": 2,
+    "window": "Mid July",
+    "windowNote": "short, tidy window",
+    "blurb": "Central Michigan around Lansing and the middle of the state, with smaller family lavender farms and gift shops. A compact mid-July window with fewer crowds than the coasts."
+  },
+  "west": {
+    "name": "West Michigan",
+    "slug": "west-michigan",
+    "order": 3,
+    "window": "Mid July",
+    "windowNote": "u-pick into August",
+    "blurb": "The Lake Michigan shoreline and fruit belt — Fennville, Mattawan, Shelby and the Grand Rapids area — home to some of the state's best-known u-pick lavender fields. Lake-moderated weather often keeps u-pick going into August."
+  },
+  "northern": {
+    "name": "Northern Michigan",
+    "slug": "northern-michigan",
+    "order": 4,
+    "window": "Mid–late July",
+    "windowNote": "finishes last, into August",
+    "blurb": "The Boyne City, Petoskey and Traverse City corridor, where cooler nights give Northern Michigan lavender a slightly later, long-lasting bloom — the last fields in the state to peak, sometimes into early August."
+  }
+}
